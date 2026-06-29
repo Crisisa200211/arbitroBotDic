@@ -1,0 +1,10 @@
+botdic-arbitro/
+├── app/                  # 📂 Carpetas de rutas (Igual que Next.js)
+│   ├── login.tsx         # 🔑 Pantalla de acceso para el árbitro
+│   ├── (tabs)/           # 📂 Contenedor de pestañas inferiores
+│   │   ├── index.tsx     # ⚽ Lista de Partidos Programados
+│   │   ├── perfil.tsx    # 👤 Datos del árbitro y cerrar sesión
+│   └── partido/[id].tsx  # ⏱️ Consola de Cancha (Marcador en tiempo real por ID)
+├── components/           # 🧩 Componentes reutilizables (Botones, Cronómetro)
+├── services/             # 🔌 Llamadas a tu API (fetch a api.ligabotdic.me)
+└── .env                  # 🌐 Tu EXPO_PUBLIC_API_URL
